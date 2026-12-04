@@ -16,6 +16,16 @@ draft: false
 **Status:** waiting on Danny. Right now `.github/workflows/deploy-backend.yml` builds with `-DskipTests` and runs no tests.
 
 **Possible incident to mention:** in October, a Hibernate enum change broke 17 `@DataJpaTest` tests locally and was reverted.
+
+**New since Nov 13 (from your sessions and GitHub, as of Dec 3)**
+- **The plan changed:** YifanWen **removed the GitHub Action on Nov 16** (commit 5052b59, "Use Jenkins as the sole deployment pipeline"). There's no `.github/workflows` folder on main now.
+- **Jenkins runs the backend tests.** Jenkins builds GrinnSkills-CD #42 and #43 failed on `AdminControllerTests` (Redis), and Danny fixed that in PR #133. That could be your "tests caught something" moment, though it's Danny's work. Ask him for details or screenshots. The Jenkins configuration lives outside the repo.
+- **Playwright is not in CI.** Tests run by hand with servers started manually, as you decided.
+- **One-click pieces you set up:**
+  - `frontend/playwright.config.js`: a setup project, 1 worker, trace on first retry
+  - `e2e/auth.setup.js`: logs in once
+  - `vite.config.js:23–24`: keeps `e2e/` out of Vitest
+- **Another real catch:** Playwright found bug #121 (see Testing Strategies).
 {{< /notes >}}
 
 ## Location in the project

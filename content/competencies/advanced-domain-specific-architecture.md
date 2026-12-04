@@ -16,6 +16,14 @@ draft: false
 - What architecture arose from the domain or technology?
 - What problem does it solve?
 - How?
+
+**New since Nov 13 (from your sessions and GitHub, as of Dec 3)**
+- **Built: PR #117.** `docs/Post Caching Notes.md` has a **"three regimens" table:**
+  1. **Time-based (posts):** fresh for 2 minutes (`postStore.js:23`). After that, show the stored copy and refresh in the background ("show whats in memory first then pull again if its old", your choice). Holds at most 300 posts, dropping the least recently used.
+  2. **Event-driven (`postCacheRules.js` lines 23–44):** deleting a post forgets it; saving your profile marks your posts stale; a rating marks the partner's posts stale; login, logout or deleting an account clears everything. The logged-in user is re-checked only when the server answers 401 ("invalidate on evidence", commit e901e2b).
+  3. **Load once (`cache/loadOnce.js` lines 22–53):** tags and agreement text. It shares a request already in progress, drops failures, and has `.reload()`.
+- **Your choices:** start small; memory only; you extended the policy to the logged-in user; for the rating trade-off you chose option 1, with the 3-day editable ratings plan in mind, and asked for option 2 to be noted in the PR.
+- **Still to confirm with PM:** that this is the right advanced competency.
 {{< /notes >}}
 
 ## Location in the project

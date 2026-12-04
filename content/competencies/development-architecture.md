@@ -20,6 +20,17 @@ draft: false
 - Frontend (React 19, Vite): api / hooks / components / pages layers.
 
 **To do:** a GrinnSkill architecture walkthrough, either in the skill-trade session or here. Take notes in your own words.
+
+**New since Nov 13 (from your sessions and GitHub, as of Dec 3)**
+- **Architecture lesson (Nov 23, in your skill-trade session):** React, through Vite (:5173), to Spring (:8080), with H2, Elasticsearch, email and Teams behind it, plus the controller/service/repository layers.
+- **Things you asked about while learning:**
+  - how `useSyncExternalStore` and `peekPost` work
+  - whether the rating problem was "an issue with the current arrangement or just a reality of the components", and "is there anything to be done to mitigate that trade off?"
+- **New architectural pieces from your PRs:**
+  - cache rules in the API layer (`posts/postCacheRules.js`)
+  - a 401 "event bus" (`api/client.js:46`, `notifyUnauthorized`, with `CurrentProfileProvider` re-checking)
+  - the one-page Exchanges layout (PR #105)
+- **Gap:** there hasn't been a dedicated session yet on retroactively learning React through the project code, which is the plan for this page and Self-learning. Your notes from the moments above may be enough, or you could do a short session.
 {{< /notes >}}
 
 ## Location in the project

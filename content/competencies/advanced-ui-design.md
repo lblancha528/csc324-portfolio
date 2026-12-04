@@ -20,6 +20,22 @@ draft: false
 **Earlier UI evidence:** the UI makeover (PR #67); feed-card options A–G, where you picked E (PR #99).
 
 **Status:** the walkthrough is not built yet (Intro.js was explored on Nov 9).
+
+**New since Nov 13 (from your sessions and GitHub, as of Dec 3)**
+- **Built: PR #108** (Community Agreement plus walkthrough tutorial; merged Nov 16 by Cici, no formal review).
+- **Your plan, then what was built:** `docs/GrinnSkill Walk-Through Tutorial Plan.md` (yours), then `(As Built).md` lines 45–53 for what changed.
+- **Alternatives considered:** intro.js vs. driver.js (you switched to driver.js; Claude made a fit table and checked licences).
+- **Your decisions:**
+  - skip one chunk at a time, with replay by chunk
+  - the bot's messages
+  - a fake post when Create Post is skipped
+  - "look around" steps
+  - slower transitions
+  - existing users get the agreement but not the tutorial
+  - the ? menus
+  - numbered rule sections "so its easier to add new ones without needing to renumber"
+  - adding sexual/pornographic content to rule 4
+- **Accessibility moment:** you caught the white flash between steps (see Evaluation).
 {{< /notes >}}
 
 ## Location in the project
