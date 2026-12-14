@@ -1,6 +1,6 @@
 ---
 title: "Advanced: Domain-Specific Architecture"
-weight: 14
+weight: 13
 date: 2026-11-13
 draft: false
 ---

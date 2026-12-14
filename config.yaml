@@ -2,6 +2,7 @@ baseURL: https://lblancha528.github.io/csc324-portfolio/
 locale: en-us
 title: Oskar's CSC324 Portfolio
 theme: archie
+disableKinds: [taxonomy, term]   # no tags or categories pages
 copyright: ""
 
 pagination:
@@ -13,18 +14,3 @@ params:
   subtitle: "Where I describe how the work I've done on GrinnSkill demonstrates my competency in major design areas"          # one-line description shown on the home page
   mainSections: [competencies]
   customcss: [css/custom.css]
-
-menu:
-  main:
-    - name: Home
-      url: /
-      weight: 1
-    - name: Competencies
-      url: /competencies/
-      weight: 2
-    - name: About
-      url: /about/
-      weight: 3
-    - name: Search
-      url: /search/
-      weight: 4

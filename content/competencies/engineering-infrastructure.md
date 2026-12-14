@@ -32,7 +32,7 @@ _Applies to every page: Engineering Process is about the right amount of prose. 
   - **"Unauthorized" when reporting (found with Cici):** in-memory sessions were lost on every deploy, plus a 30-minute idle timeout. You picked fixes 1 and 2, and asked Danny about persistent sessions, which became his PR #119.
   - **Teams report messages never arrived:** likely a webhook setting missing on the server. You raised it with Danny.
   - **Redis/WSL setup** for Playwright (Nov 23–26). You installed Redis yourself and added the fixes to the README.
-- **Not yours:** the Jenkins/CI work (Danny and Yifan).
+- **Not yours:** the Jenkins/CI work (Danny).
 
 **Tool help/hinder stories (session search, Dec 3)**. Dates are approximate; your words are in quotes.
 - **Claude Code as the main tool (help and hinder):**

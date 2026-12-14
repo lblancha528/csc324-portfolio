@@ -1,0 +1,81 @@
+{{ define "main" }}
+<main>
+  <article>
+    <div class="post-container">
+      <!-- Main Content -->
+      <div class="post-content">
+        <div class="title">
+          <h1 class="title">{{ .Title }}</h1>
+          {{- if eq .Section "competencies" }}
+          <nav class="jump-menu">
+            <label for="jump-to">Jump to:</label>
+            <select id="jump-to" onchange="if (this.value) window.location.href = this.value">
+              {{- $group := "" }}
+              {{- range where .CurrentSection.RegularPages.ByWeight "Params.hidden" "ne" true }}
+                {{- $parts := split .Title ": " }}
+                {{- $g := index $parts 0 }}{{ $name := delimit (after 1 $parts) ": " }}
+                {{- if ne $g $group }}{{ if ne $group "" }}</optgroup>{{ end }}<optgroup label="{{ $g }}">{{ $group = $g }}{{ end }}
+                <option value="{{ .RelPermalink }}"{{ if eq .RelPermalink $.RelPermalink }} selected{{ end }}>{{ $name }}</option>
+              {{- end }}
+              {{- if ne $group "" }}</optgroup>{{ end }}
+            </select>
+          </nav>
+          {{- end }}
+        </div>
+        {{ if isset .Params "tldr" }}
+        <div class="tldr">
+          <strong>tl;dr:</strong>
+          {{ .Params.tldr }}
+        </div>{{ end }}
+        <section class="body">
+          {{ .Content }}
+        </section>
+        {{- if eq .Section "competencies" }}
+        {{- $pages := where .CurrentSection.RegularPages.ByWeight "Params.hidden" "ne" true }}
+        {{- $prev := false }}{{ $next := false }}{{ $found := false }}
+        {{- range $pages }}
+          {{- if $found }}{{ if not $next }}{{ $next = . }}{{ end }}
+          {{- else if eq .RelPermalink $.RelPermalink }}{{ $found = true }}
+          {{- else }}{{ $prev = . }}{{ end }}
+        {{- end }}
+        <nav class="article-nav">
+          {{- with $prev }}<a class="article-nav-prev" href="{{ .RelPermalink }}">⟵ {{ .Title }}</a>{{ else }}<span></span>{{ end }}
+          {{- with $next }}<a class="article-nav-next" href="{{ .RelPermalink }}">{{ .Title }} ⟶</a>{{ end }}
+        </nav>
+        {{- end }}
+        <div class="post-tags">
+          {{ if ne .Type "page" }}
+          {{ if gt .Params.tags 0 }}
+          <nav class="nav tags">
+            <ul class="tags">
+              {{ range .Params.tags }}
+              <li><a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/">{{ . }}</a></li>
+              {{ end }}
+            </ul>
+          </nav>
+          {{ end }}
+          {{ end }}
+        </div>
+      </div>
+
+      <!-- TOC -->
+      {{ if and (isset .Params "toc") (.Params.toc) }}
+      <div class="toc">
+        <strong>Table of contents:</strong>
+        {{ .TableOfContents }}
+      </div>
+      {{ end }}
+    </div>
+
+    <!-- Disqus -->
+    {{- $.Scratch.Set "isDisqus" true -}}
+    {{ if not .Site.Config.Services.Disqus.Shortname }}
+    {{- $.Scratch.Set "isDisqus" false -}}
+    {{ end }}
+
+    {{- if eq ($.Scratch.Get "isDisqus") true -}}
+    {{- partial "disqus.html" . -}}
+    {{- end -}}
+  </article>
+</main>
+{{ end }}

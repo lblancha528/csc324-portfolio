@@ -1,6 +1,6 @@
 ---
 title: "Advanced: Testing Technologies"
-weight: 13
+weight: 14
 date: 2026-11-13
 draft: false
 ---

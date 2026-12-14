@@ -32,7 +32,7 @@ _Applies to every page: Engineering Process is about the right amount of prose. 
 - **PRs filed since Nov 13:** #105, #108, #114, #117, #121, #122, #125.
 - **More instances:**
   - you merged teammates' PRs #109, #113, #115, #119, #120 and #123
-  - YifanWen's commit 10e9ca2 loads report rules from your Community Agreement
+  - Danny's commit 10e9ca2 (as YifanWen) loads report rules from your Community Agreement
   - you handed #111 to Cici
   - Cici drew the category icon for #122
   - your Playwright tests were adapted to Danny's #119 Redis logins (305dde3, 86c7616)
