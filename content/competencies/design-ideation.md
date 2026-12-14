@@ -6,7 +6,10 @@ draft: false
 ---
 
 {{< notes >}}
-**STATUS: 🟡 Draft done (Dec 3), needs a revisit.** XXX: is this enough? (Ask PM.) Discussion only covers team ideation so far. Your own examples are still unused: the tutorial brainstorm, the Exchanges "3 options" (#105), feed cards A–G (#99) and tags (#122). "Must have" features are not covered yet.
+**PM, Dec 4:** **The team ideation as written is fine.** Remove the "is that enough?" XXX. Adding your own examples is optional.
+_Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
+
+**STATUS: ✅ Done (Dec 4).** PM says the team ideation is fine. Adding your own examples is optional.
 
 **Not discussed with PM yet.**
 
@@ -37,5 +40,3 @@ None
 
 ## Discussion
 My group primarily spent our ideation time collecting the results of our interviews and identifying common themes throughout. Then, for each common theme, we brainstormed as many ways as possible to address that concern or idea. Many possible solutions came directly from interviewee suggestions, but others came from our understanding of what was realistic to implement and aligned with our goals for the platform. 
-
-XXX is that enough? we lowkey didn't ideate how we were supposed to..

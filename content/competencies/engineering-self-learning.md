@@ -6,6 +6,9 @@ draft: false
 ---
 
 {{< notes >}}
+**PM, Dec 4:** **Topic: learning React with Claude, which you're doing now.** Keep a record of the sessions (questions asked, what clicked, quiz results) as you go.
+_Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
+
 **Plan (PM meeting, Nov 13)**
 - Mingled with, and partly interchangeable with, **Architecture**. Both cover the process and findings of using Claude to retroactively understand React through the project's code.
 - One page covers the **broad strokes** and the other the **realization(s)**. Which page is which is flexible.
@@ -32,3 +35,4 @@ draft: false
 ## Use of generative AI
 
 ## Discussion
+XXX learning react from Claude through completed project

@@ -6,6 +6,9 @@ draft: false
 ---
 
 {{< notes >}}
+**PM, Dec 4:** **Code review: review Cici's PR #135, "Show Red Dot for Pending Exchange Requests" (the notification badges; still open).** Due about Dec 18. Write the review yourself.
+_Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
+
 **Plan (PM meeting, Nov 13)**
 - Four instances of collaboration.
 - **Do at least one code review using GitHub's built-in review/commenting features within the next 5 weeks (by about Dec 18).**

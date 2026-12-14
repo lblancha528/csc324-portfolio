@@ -6,6 +6,9 @@ draft: false
 ---
 
 {{< notes >}}
+**PM, Dec 4:** **Confirmed by PM:** the walkthrough tutorial (#108).
+_Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
+
 **Plan (PM meeting, Nov 13)**
 - Your overall UI work is a good starting place, but the focus will likely be the **walkthrough tutorial** (your next task).
 - Specifically: your process of deciding **what to highlight, and why**, when designing the tutorial.

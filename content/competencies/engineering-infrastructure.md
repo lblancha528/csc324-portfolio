@@ -6,6 +6,9 @@ draft: false
 ---
 
 {{< notes >}}
+**PM, Dec 4:** **Only list YOUR tools. Claude Code as the main tool is fine.** The login bug story can be used here and on Testing Strategies.
+_Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
+
 **STATUS: 🟡 Outline only (Dec 3).** Discussion is still XXX bullet notes: the tool list and the login-bug story. Open question: should you list tools your groupmates used? (Ask PM.) Location, My contributions and Use of generative AI are still empty.
 
 **Plan (PM meeting, Nov 13)**
@@ -77,6 +80,6 @@ draft: false
 All of my coding and development work was done using CLaude.
 
 ## Discussion
-XXX tools: claude, vscode, github, vitest, playwright - XXX do i list tools my groupmates used?
+XXX tools: claude, vscode, github, vitest, playwright 
 
 XXX Story: caching regime introduced a bug that prevented users from logging in. Wasn't caught until playwright tests couldn't login. This was because the unit tests for caching written by claude only assessed static data, not moments of change, which is where this big occured.

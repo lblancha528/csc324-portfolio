@@ -6,7 +6,10 @@ draft: false
 ---
 
 {{< notes >}}
-**STATUS: ⏸️ Skipped for now (Dec 3).** Wait for the user testing of the finished app planned for next week (week of Dec 7), then write this page from that study.
+**PM, Dec 4:** **Heuristic evaluations happen this weekend (Dec 5–6). Write this page up after them.**
+_Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
+
+**STATUS: 🔜 Ready to write (Dec 14).** The heuristic evaluations are done. Write this page from them.
 
 **Not discussed with PM yet.**
 
@@ -42,3 +45,4 @@ draft: false
 ## Use of generative AI
 
 ## Discussion
+XXX heuristic evaluation findings

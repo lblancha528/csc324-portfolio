@@ -6,6 +6,9 @@ draft: false
 ---
 
 {{< notes >}}
+**PM, Dec 4:** Not discussed. Make sure it cites no fictional interviews. PM said to take the fictional section out of the study doc.
+_Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
+
 **STATUS: ✅ Draft done (Dec 3).** No XXX left. Reread it later to check that it cites only real interviews.
 
 **Not discussed with PM yet.**

@@ -6,6 +6,9 @@ draft: false
 ---
 
 {{< notes >}}
+**PM, Dec 4:** Add code snippets and citations (already on your to-do list).
+_Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
+
 **STATUS: 🟡 Draft done (Dec 3), needs a revisit.** TODO: add citations and specific code examples (e.g. the `usePost(id)` hook, the private Map and `keyFor = String(id)`; file:line refs are below). Fill in *Location in the project* (PR #117 plus file paths).
 
 **Plan (PM meeting, Nov 13): the post views plan**

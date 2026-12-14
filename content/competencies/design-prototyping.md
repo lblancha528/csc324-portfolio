@@ -6,7 +6,10 @@ draft: false
 ---
 
 {{< notes >}}
-**STATUS: 🟡 Draft done (Dec 3), needs a revisit.** XXX in Discussion: should you explain all three prototypes or only yours? (Ask PM tomorrow.) Question 2 isn't covered yet, and the tutorial plan vs. as-built comparison isn't used yet (optional).
+**PM, Dec 4:** **Only explain YOUR prototype (Question 3).** Remove the XXX and the other two prototype paragraphs.
+_Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
+
+**STATUS: ✅ Done (Dec 4).** Only your own prototype is explained, per PM, and no XXX is left. Optional: more specific citations or images, if time allows.
 
 **Not discussed with PM yet.**
 
@@ -27,13 +30,13 @@ draft: false
 
 ## Location in the project
 Our prototyping documents are found in skill-trade/docs/prototyping. 
-Our main write up is in the top folder here, /prototyping.md. The /images folder contains both pictures of our paper and digital prototypes and the images used as filter icons later in the project. 
+Our main write up is in the top folder here, /prototyping.md. The /images folder contains both pictures of our paper and digital prototypes (/prototype-... .png) and some images used in prototyping and the end UI. 
 
 ## My contributions
 I conducted three interviews regarding question 3 below.
 
 ## Use of generative AI
-I did not use AI for my part of this phase. I am unsure if Cici used AI to generate the digital prototype for her interviews, though I suspect so.
+I did not use AI for my part of this phase. 
 
 ## Discussion
 The primary questions my group had going into the prototyping phase were:
@@ -44,11 +47,7 @@ The primary questions my group had going into the prototyping phase were:
 
 For each of these, we designed a paper or digital prototype or set of paper prototypes to assess user preferences and comfort with our ideas.
 
-For the first question, how users search, Cici made a digital version of what is now our main page with a search bar and filter icons at the top, and three columns of small post views underneath. The preview had very minimal functionality, such as being able to type in the search bar and click to enlarge posts. Have a look at skill-trade/docs/prototyping/images/prototype-random-page.png. We presented interviewee's with a scenario where they are looking for a specific skill and observed how they went about narrowing down the options to get there.
-
-From this interview, XXX (do I need to explain all three prototypes or just what I worked on?)
-
 I was responsible for interviewing and answering question 3. To this end, I made a paper prototype of what is now our full-page post display. This version has a large title and username at the top, three small images below, then a description, category tags, location, and timeframe to the left, and in the right column, a rating out of five stars, then the 'looking for' box, AI use, the send offer button, then a compatibility notification indication 'you' have something this user is looking for. See this at /images/prototype-listing-display.jpg. 
 
-From this interview, I discovered that users generally found this page easy to read and understand at a glace. Titles for the different types of information were more helpful than potentially abstract icons. Users found the five-star rating to be the most important information when considering whether to send an offer. To that end, users wanted to see more information about the other person's experience, number of past matches, and more identifying information. 
+From this interview, I discovered that users generally found this page easy to read and understand at a glace. Titles for the different types of information were more helpful than potentially abstract icons. Users found the five-star rating to be the most important information when considering whether to send an offer. To that end, users wanted to see more information about the other person's experience/ability, number of past matches, and more identifying information. 
 

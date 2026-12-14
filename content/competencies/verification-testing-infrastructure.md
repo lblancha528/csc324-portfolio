@@ -6,6 +6,9 @@ draft: false
 ---
 
 {{< notes >}}
+**PM, Dec 4:** **PR #136 counts** (coverage tools, the GitHub Actions test workflow, Coverage Gutters in VS Code). You don't need Jenkins.
+_Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
+
 **Plan (PM meeting, Nov 13)**
 - **Danny is adding tests to CI.** That will be the topic for this page.
 
@@ -31,7 +34,9 @@ draft: false
 ## Location in the project
 
 ## My contributions
+I asked Claude to implement these coverage tools and add a GitHub Action to our repo to verify new PRs.
 
 ## Use of generative AI
 
 ## Discussion
+XXX coverage tools from PR136

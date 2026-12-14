@@ -6,6 +6,9 @@ draft: false
 ---
 
 {{< notes >}}
+**PM, Dec 4:** **Confirmed by PM:** this is the right competency for the caching work (#117).
+_Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
+
 **Which advanced competency is this? Confirm with PM.** "Advanced development" was mentioned. Domain-specific architecture is a guess.
 
 **Plan (PM meeting, Nov 13)**
