@@ -6,6 +6,25 @@ draft: false
 ---
 
 {{< notes >}}
+**STATUS: 🟡 Notes only (Dec 15).** Needs 4 instances, including (1) a bug, (2) a PR you filed and (3) a code review **you performed**. #3 is still missing, and Cici's review in Teams doesn't count as yours. Candidate instances are in the evidence below. PM questions are in the notes file.
+
+**📎 Candidate instances (Dec 15).** The prompt needs 4, including a bug, a PR you filed, and a code review **you performed**.
+- **(1) Bug, filed and resolved with others: "Unauthorized" when reporting (Nov 16).**
+  - You and Cici found it together.
+  - The cause: logins were kept only in the server's memory (lost on every deploy), and sessions expired after 30 idle minutes.
+  - You fixed 1 and 2 in PR #114, and asked Danny about persistent logins, which became his **PR #119**.
+  - A real back-and-forth across all three of you.
+- **(2) A PR you filed with back-and-forth: #114**
+  - Cici approved it with a comment (and the approval landed about 30 seconds before your last fix).
+  - It connected your report UI to Danny's reporting backend (#109).
+- **Coordination on Danny's #107 / #109 (Nov 15):**
+  - You sent Danny the rule numbering and key system to use in reporting (#53).
+  - Your branch and his conflicted in `SettingsPage.jsx`.
+  - Danny closed #107 and folded the fixes into #109.
+  - Your comment on #107 was Claude-written, so cite the coordination, not the comment's text.
+- **Cici's Nov 15 messages:** she flagged the #107 conflict, and found a bug during interviews that Danny fixed. Those are Teams messages, not GitHub (question for PM).
+- **(3) Code review: still missing.** #135 merged on Dec 7 with no review, and there are no open PRs now.
+
 **PM, Dec 4:** **Code review: review Cici's PR #135, "Show Red Dot for Pending Exchange Requests" (the notification badges; still open).** Due about Dec 18. Write the review yourself.
 _Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
 
@@ -46,3 +65,5 @@ _Applies to every page: Engineering Process is about the right amount of prose. 
 ## Use of generative AI
 
 ## Discussion
+XXX the only time I can remember specifically asking my group for input was for aestetic decisions? there's that bug with the login but that was specifically noncollaborative and I fixed it on my own. Our teams chat is 90% sharing files and coordinating for presentations; after needfinding phase, we didn't discuss that much besides for presentations and meetings
+XXX !! 11/15 cici texted the group about a conflict in PR107. For PR107 Cici did a decent code review but posted it in teams not in github system XXX check if that's fine with PM, can add screenshots to the github. Same day she identified a bug when doing interviews, identified the cause, messaged again and Danny fixed the issue

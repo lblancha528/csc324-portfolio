@@ -9,7 +9,7 @@ draft: false
 **PM, Dec 4:** **Only list YOUR tools. Claude Code as the main tool is fine.** The login bug story can be used here and on Testing Strategies.
 _Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
 
-**STATUS: 🟡 Outline only (Dec 3).** Discussion is still XXX bullet notes: the tool list and the login-bug story. Open question: should you list tools your groupmates used? (Ask PM.) Location, My contributions and Use of generative AI are still empty.
+**STATUS: 🟡 Outline only (Dec 15).** Two XXX bullets: the tools list and the login-bug story (short version; the full story is on Testing Strategies). Location and My contributions are empty. Typo on line 80: "CLaude".
 
 **Plan (PM meeting, Nov 13)**
 - Reflect on the **post-MVP user testing** you did.

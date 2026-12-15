@@ -6,6 +6,8 @@ draft: false
 ---
 
 {{< notes >}}
+**STATUS: 🟡 One sentence (Dec 15).** Write up PR #136: the coverage tools (Vitest coverage, JaCoCo), the GitHub Actions test workflow, Coverage Gutters in VS Code, and the Windows-only test failure that passed on Linux.
+
 **PM, Dec 4:** **PR #136 counts** (coverage tools, the GitHub Actions test workflow, Coverage Gutters in VS Code). You don't need Jenkins.
 _Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
 
