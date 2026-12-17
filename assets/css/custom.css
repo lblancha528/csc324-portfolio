@@ -31,3 +31,11 @@
 /* "Jump to" competency menu under each page title */
 .jump-menu { margin: 0.5rem 0 1.5rem; display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
 .jump-menu select { font: inherit; padding: 0.25rem 0.4rem; max-width: 100%; }
+
+/* Hide the theme's "#" / "##" marks before headings */
+h1::before, h2::before, h3::before, h4::before, h5::before, h6::before { content: none; }
+
+/* Heading sizes inside competency pages (the theme gives every level the same size) */
+.post-content .body h2 { font-size: 1.4rem; margin-top: 2rem; }
+.post-content .body h3 { font-size: 1.15rem; margin-top: 1.5rem; }
+.post-content .body h4 { font-size: 1rem; }
