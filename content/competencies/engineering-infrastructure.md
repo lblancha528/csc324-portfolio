@@ -77,9 +77,10 @@ _Applies to every page: Engineering Process is about the right amount of prose. 
 ## My contributions
 
 ## Use of generative AI
-All of my coding and development work was done using CLaude.
+All of my coding and development work was done using Claude.
 
 ## Discussion
 XXX tools: claude, vscode, github, vitest, playwright 
 
-XXX Story: caching regime introduced a bug that prevented users from logging in. Wasn't caught until playwright tests couldn't login. This was because the unit tests for caching written by claude only assessed static data, not moments of change, which is where this big occured.
+XXX Story: caching regimen introduced a bug that prevented users from logging in. Wasn't caught until playwright tests couldn't login. This was because the unit tests for caching written by claude only assessed static data, not moments of change, which is where this big occured.
+

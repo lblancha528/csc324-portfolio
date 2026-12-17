@@ -9,7 +9,16 @@ draft: false
 **PM, Dec 4:** **The team ideation as written is fine.** Remove the "is that enough?" XXX. Adding your own examples is optional.
 _Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
 
-**STATUS: ✅ Done (Dec 4).** PM says the team ideation is fine. Adding your own examples is optional.
+**STATUS: 🔁 Reopened (PM, Dec 15): "more on that!, add personas too".**
+- **Personas:** [docs/needfinding-and-ideation.md §4, starting at line 200](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/f3cb520c05a9a038914bb9fb59f7173bda7ece05/docs/needfinding-and-ideation.md#L200).
+  - They're grouped into three exchange types: Mandy (creative products), Nicky (everyday services) and Jimmy (skill teaching).
+  - Each one is split into a provider and a recipient (4.1–4.6, Mandy A/B, Nicky A/B, Jimmy A/B), each with Background, Wants and Concerns.
+  - The team made them on Sep 15 (Cici committed them), right before the §5 ideation at line 415, which says it was "based on our needfinding research and personas".
+- **Your own ideation examples, still unused:**
+  - the tutorial brainstorm (your plan doc, "DO NOT BEGIN CODING")
+  - the Exchanges "3 options" (#105)
+  - feed cards A–G (#99)
+  - tags and categories (#122)
 
 **Not discussed with PM yet.**
 

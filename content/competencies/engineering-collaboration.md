@@ -6,7 +6,8 @@ draft: false
 ---
 
 {{< notes >}}
-**STATUS: 🟡 Notes only (Dec 15).** Needs 4 instances, including (1) a bug, (2) a PR you filed and (3) a code review **you performed**. #3 is still missing, and Cici's review in Teams doesn't count as yours. Candidate instances are in the evidence below. PM questions are in the notes file.
+**STATUS: 🟡 Notes only. PM (Dec 15): a retroactive review is fine ("leave comments"), and Teams screenshots are fine as evidence.**
+- **To do:** review merged **PR #135** (Cici, "Show Red Dot for Pending Exchange Requests") on GitHub. Leave real comments on specific lines, write them yourself, then cite the review link here.
 
 **📎 Candidate instances (Dec 15).** The prompt needs 4, including a bug, a PR you filed, and a code review **you performed**.
 - **(1) Bug, filed and resolved with others: "Unauthorized" when reporting (Nov 16).**
@@ -67,3 +68,5 @@ _Applies to every page: Engineering Process is about the right amount of prose. 
 ## Discussion
 XXX the only time I can remember specifically asking my group for input was for aestetic decisions? there's that bug with the login but that was specifically noncollaborative and I fixed it on my own. Our teams chat is 90% sharing files and coordinating for presentations; after needfinding phase, we didn't discuss that much besides for presentations and meetings
 XXX !! 11/15 cici texted the group about a conflict in PR107. For PR107 Cici did a decent code review but posted it in teams not in github system XXX check if that's fine with PM, can add screenshots to the github. Same day she identified a bug when doing interviews, identified the cause, messaged again and Danny fixed the issue
+
+XXX reviewed PR#135 - red dot for 'action required'
