@@ -45,4 +45,4 @@ _Applies to every page: Engineering Process is about the right amount of prose. 
 ## Use of generative AI
 
 ## Discussion
-XXX finish self learning GrinnSkill with Claude
+XXX finish self learning GrinnSkill with Claude, diagram of site, don't worry about overlap with selflearning. 

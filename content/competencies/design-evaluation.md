@@ -9,7 +9,7 @@ draft: false
 **PM, Dec 4:** **Heuristic evaluations happen this weekend (Dec 5–6). Write this page up after them.**
 _Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
 
-**STATUS: ✅ Done (Dec 17).**
+**STATUS: ✅ Done, approved by PM (Dec 17).**
 
 **📎 Evidence (Dec 15)**
 - **Your heuristic evaluation:** [docs/formal-evaluation/heuristic-evaluation.md, "Oskar" section, lines 217–243](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/f3cb520c05a9a038914bb9fb59f7173bda7ece05/docs/formal-evaluation/heuristic-evaluation.md#L217-L243). Participant: Judd Brau, Dec 6. Task: "Explore the site and comment on what it does well and poorly." Your findings:

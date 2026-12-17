@@ -6,7 +6,7 @@ draft: false
 ---
 
 {{< notes >}}
-**STATUS: 🟡 Notes only. PM (Dec 15): a retroactive review is fine ("leave comments"), and Teams screenshots are fine as evidence.**
+**STATUS: 🟡 On the right track, per PM (Dec 17).** Finish the 4 instances: bug #71, PR #114, the #135 review, and the reporting chain #53 → #107 → #109. Note in Use of generative AI that the #53, #107 and #114 comments were Claude-written.
 - **To do:** review merged **PR #135** (Cici, "Show Red Dot for Pending Exchange Requests") on GitHub. Leave real comments on specific lines, write them yourself, then cite the review link here.
 
 **📎 Candidate instances (Dec 15).** The prompt needs 4, including a bug, a PR you filed, and a code review **you performed**.
@@ -74,6 +74,7 @@ A PR filed: I filed many PRs throughout the semester as I completed featural wor
 A code review performed: Although unfortunately retroactive, I reviewed Cici's [PR #135](https://github.com/grinnell-csc324-fall-2026/skill-trade/pull/135) which added a small red dot to Exchanges that are waiting on User action. I examined each part of her modifications, opened the site, and left comments on possible fixes XXX
 
 PR 135, Cici's red dot feature
+
 bonus: process of reporting feature, 53-communicating-107-107-114
 
 XXX comments on 53 107 114 are ai

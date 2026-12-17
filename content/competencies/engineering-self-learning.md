@@ -37,4 +37,4 @@ _Applies to every page: Engineering Process is about the right amount of prose. 
 ## Use of generative AI
 
 ## Discussion
-XXX learning react from Claude through completed project
+XXX learning react from Claude through completed project, process of figuring stuff out
