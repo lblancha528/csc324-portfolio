@@ -66,7 +66,10 @@ _Applies to every page: Engineering Process is about the right amount of prose. 
 ## Use of generative AI
 
 ## Discussion
-XXX the only time I can remember specifically asking my group for input was for aestetic decisions? there's that bug with the login but that was specifically noncollaborative and I fixed it on my own. Our teams chat is 90% sharing files and coordinating for presentations; after needfinding phase, we didn't discuss that much besides for presentations and meetings
-XXX !! 11/15 cici texted the group about a conflict in PR107. For PR107 Cici did a decent code review but posted it in teams not in github system XXX check if that's fine with PM, can add screenshots to the github. Same day she identified a bug when doing interviews, identified the cause, messaged again and Danny fixed the issue
 
-XXX reviewed PR#135 - red dot for 'action required'
+bug filed/resolved: issue 71 to PR 126, can't delete accounts
+PR filed: PR 114, settling merge conflicts with report buttons, Cici and Danny approved it
+code review performed: PR 135, Cici's red dot feature
+bonus: process of reporting feature, 53-communicating-107-107-114
+
+XXX comments on 53 107 114 are ai
