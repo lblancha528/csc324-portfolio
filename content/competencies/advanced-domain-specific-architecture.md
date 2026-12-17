@@ -62,8 +62,8 @@ _Applies to every page: Engineering Process is about the right amount of prose. 
 - [frontend/src/cache](https://github.com/grinnell-csc324-fall-2026/skill-trade/tree/f3cb520c05a9a038914bb9fb59f7173bda7ece05/frontend/src/cache)
 - [frontend/src/components/auth](https://github.com/grinnell-csc324-fall-2026/skill-trade/tree/f3cb520c05a9a038914bb9fb59f7173bda7ece05/frontend/src/components/auth)
 - [frontend/src/hooks](https://github.com/grinnell-csc324-fall-2026/skill-trade/tree/f3cb520c05a9a038914bb9fb59f7173bda7ece05/frontend/src/hooks)
-- [frontend/src/posts](https://github.com/grinnell-csc324-fall-2026/skill-trade/tree/f3cb520c05a9a038914bb9fb59f7173bda7ece05/frontend/src/posts)
-- [frontend/src/profile](https://github.com/grinnell-csc324-fall-2026/skill-trade/tree/f3cb520c05a9a038914bb9fb59f7173bda7ece05/frontend/src/profile)
+- [frontend/src/Posts](https://github.com/grinnell-csc324-fall-2026/skill-trade/tree/f3cb520c05a9a038914bb9fb59f7173bda7ece05/frontend/src/posts)
+- [frontend/src/Profile](https://github.com/grinnell-csc324-fall-2026/skill-trade/tree/f3cb520c05a9a038914bb9fb59f7173bda7ece05/frontend/src/profile)
 
 The Claude notes of the planning sessions for the caching regimen are in [docs/Post Caching Notes.md](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/f3cb520c05a9a038914bb9fb59f7173bda7ece05/docs/Post%20Caching%20Notes.md)
 
@@ -75,37 +75,37 @@ Code, tests, documentation, and session write ups written by Claude.
 
 ## Discussion
 
-Due to its nature as a post discovery platform, GrinnSkill must handle storing, retrieving, and displaying a lot of dynamic information, sometimes repeatedly so. To reduce some of this load, I designed a caching regimen that stores post data locally with the client to reduce the frequency of calls to the server.
+Due to its nature as a Post discovery platform, GrinnSkill must handle storing, retrieving, and displaying a lot of dynamic information, sometimes repeatedly so. To reduce some of this load, I designed a caching regimen that stores Post data locally with the client to reduce the frequency of calls to the server.
 
-Prior to the merging of [PR #117](https://github.com/grinnell-csc324-fall-2026/skill-trade/pull/117), each screen fetched and stored its own copy of whatever data it needed. For example, the Community Agreement list was fetched by the Community Agreement page on new logins, the Agreements page revisitable in Settings, and by the Report menu available from many pages. Similarly, the list of Tags was separately fetched every time the user opened a New Post form. Additionally, for each post, each screen that displayed it made its own fetch request. Thus, for example, when opening the full-page view of a Post by clicking the card view of that Post on the main search page, the full view page would request the Post data from the server, often briefly requiring a loading screen as the information was fetched, even though the search page already had that data available. This impetus is also described in [Post Caching Notes](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/f3cb520c05a9a038914bb9fb59f7173bda7ece05/docs/Post%20Caching%20Notes.md).
+Prior to the merging of [PR #117](https://github.com/grinnell-csc324-fall-2026/skill-trade/pull/117), each screen fetched and stored its own copy of whatever data it needed. For example, the Community Agreement list was fetched by the Community Agreement page on new logins, the Agreements page revisitable in Settings, and by the Report menu available from many pages. Similarly, the list of Tags was separately fetched every time the user opened a New Post form. Additionally, for each Post, each screen that displayed it made its own fetch request. Thus, for example, when opening the full-page view of a Post by clicking the card view of that Post on the main Search page, the full view page would request the Post data from the server, often briefly requiring a loading screen as the information was fetched, even though the Search page already had that data available. This impetus is also described in [Post Caching Notes](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/f3cb520c05a9a038914bb9fb59f7173bda7ece05/docs/Post%20Caching%20Notes.md).
 
 ```js
 return apiRequest(query ? `/api/posts?${query}` : '/api/posts')
 ```
-[posts.js before PR #117 line 21](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/9e93e345022a1323d94f9a3ceba27c6e73330877/frontend/src/api/posts.js#L21)
+[Posts.js before PR #117 line 21](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/9e93e345022a1323d94f9a3ceba27c6e73330877/frontend/src/api/posts.js#L21)
 
 ```js
 return apiRequest(query ? `/api/profile/me/posts?${query}` : '/api/profile/me/posts')
 ```
-[profile.js before PR #117 line 32](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/9e93e345022a1323d94f9a3ceba27c6e73330877/frontend/src/api/profile.js#L32)
+[Profile.js before PR #117 line 32](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/9e93e345022a1323d94f9a3ceba27c6e73330877/frontend/src/api/profile.js#L32)
 
-Both code snippets above show a page the needs Post data making a direct request to the server. In these and other places, each page that wanted to display Post data was making its own API request. After PR #117, pages with lists of data (e.g., search page) fill the cache with recent data and opening a Post (full page view) reads from the cache, or requests the server if the Post is not cached yet. The updated versions of the same code are visible below, in which list page requests for Post data for full page view are requested from the server, then stored in the cache.
+Both code snippets above show a page the needs Post data making a direct request to the server. In these and other places, each page that wanted to display Post data was making its own API request. After PR #117, pages with lists of data (e.g., Search page) fill the cache with recent data and opening a Post (full page view) reads from the cache, or requests the server if the Post is not cached yet. The updated versions of the same code are visible below, in which list page requests for Post data for full page view are requested from the server, then stored in the cache.
 
 ```js
 return storingPosts(apiRequest(query ? `/api/posts?${query}` : '/api/posts'), pagePosts)
 ```
-[posts.js after PR #117 line 37](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/f3cb520c05a9a038914bb9fb59f7173bda7ece05/frontend/src/api/posts.js#L37)
+[Posts.js after PR #117 line 37](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/f3cb520c05a9a038914bb9fb59f7173bda7ece05/frontend/src/api/posts.js#L37)
 
 ```js
 return storingPosts(apiRequest(query ? `/api/profile/me/posts?${query}` : '/api/profile/me/posts'), (page) => page?.posts)
 ```
-[profile.js after PR #117 line 38](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/f3cb520c05a9a038914bb9fb59f7173bda7ece05/frontend/src/api/profile.js#L38)
+[Profile.js after PR #117 line 38](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/f3cb520c05a9a038914bb9fb59f7173bda7ece05/frontend/src/api/profile.js#L38)
 
-Since each screen was storing its own copy, over time or due to errors, these copies might get out of sync with each other. For example, if a user edits one of their posts, other pages that display that post would not reload the data until the Post was specifically opened or the page was reloaded.
+Since each screen was storing its own copy, over time or due to errors, these copies might get out of sync with each other. For example, if a user edits one of their Posts, other pages that display that Post would not reload the data until the Post was specifically opened or the page was reloaded.
 
-Our caching regimen has three main policies distinguished as Time Based, Event Driven, and Load Once. The nature of the site (domain) guided this split (architecture) as each of these policies deal with a different data category that must be updated and handled in different ways. This is because any user can update communally-accessed data (their posts) at any time, meaning stored data can become out of date after only a short time. Additionally, certain actions might only affect *other* users' data, and all pages of the site rely on the integrated privacy of the current user and their privileges. Thus, it's crucial to know what data is available when and to who. Each policy of the regimen deals with data of a different lifespan, so to speak, with different inciting actions, and so the regimen has different priorities for each.
+Our caching regimen has three main policies distinguished as Time Based, Event Driven, and Load Once. The nature of the site (domain) guided this split (architecture) as each of these policies deal with a different data category that must be updated and handled in different ways. This is because any user can update communally-accessed data (their Posts) at any time, meaning stored data can become out of date after only a short time. Additionally, certain actions might only affect *other* users' data, and all pages of the site rely on the integrated privacy of the current user and their privileges. Thus, it's crucial to know what data is available when and to who. Each policy of the regimen deals with data of a different lifespan, so to speak, with different inciting actions, and so the regimen has different priorities for each.
 
-Post data is the most likely to update frequently and can be changed by anyone at any time, so it is considered unfresh after a short, fixed amount of time (2 minutes), as shown in the snippet below. Notably, counting a post that is stored in the cache as unfresh does not automatically rerequest that post's data from the server. Instead, the next time that post needs to be displayed, the page will display the stale data briefly while the new data is requested and the page updates. This eliminates the loading screen when opening a post that should be available. 
+Post data is the most likely to update frequently and can be changed by anyone at any time, so it is considered unfresh after a short, fixed amount of time (2 minutes), as shown in the snippet below. Notably, counting a Post that is stored in the cache as unfresh does not automatically rerequest that Post's data from the server. Instead, the next time that Post needs to be displayed, the page will display the stale data briefly while the new data is requested and the page updates. This eliminates the loading screen when opening a Post that should be available. 
 
 ```js
 /** How long a fetched post counts as up to date. */
@@ -113,7 +113,7 @@ export const FRESH_FOR_MS = 2 * 60 * 1000
 ```
 [postStore.js lines 22-23](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/f3cb520c05a9a038914bb9fb59f7173bda7ece05/frontend/src/posts/postStore.js#L22-L23)
 
-Portions of post data can change for a number of actions the current user takes. Besides the 2-minute freshness window, post data must be updated when a post is created, edited, or deleted, when the user updates their profile, when a rating is made or updated, and upon a change in account status (login, logout, or delete account). The table below from [`Post Caching Notes.md` lines 131-137](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/f3cb520c05a9a038914bb9fb59f7173bda7ece05/docs/Post%20Caching%20Notes.md#L131-L137) outlines the events that might cause a user's Post-related data to change. Some data are marked as stale, which jumps right to the 'display stale, call server' event that happens with unfresh cache data. Again, an unfresh or stale Post in cache does not automatically send an API request to refresh the data. The next time that data is needed, the stale/unfresh-ness ensures the data is checked from the server.
+Portions of Post data can change for a number of actions the current user takes. Besides the 2-minute freshness window, Post data must be updated when a Post is created, edited, or deleted, when the user updates their Profile, when a Rating is made or updated, and upon a change in account status (login, logout, or delete account). The table below from [`Post Caching Notes.md` lines 131-137](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/f3cb520c05a9a038914bb9fb59f7173bda7ece05/docs/Post%20Caching%20Notes.md#L131-L137) outlines the events that might cause a user's Post-related data to change. Some data are marked as stale, which jumps right to the 'display stale, call server' event that happens with unfresh cache data. Again, an unfresh or stale Post in cache does not automatically send an API request to refresh the data. The next time that data is needed, the stale/unfresh-ness ensures the data is checked from the server.
 
 | Event | What changes on posts | Store action | Called from |
 |---|---|---|---|
@@ -131,7 +131,7 @@ The last facet of the caching regimen deals with site-wide data that could chang
 // for every user, so it's kept across logins.
 export const getTags = loadOnce(() => apiRequest('/api/tags'))
 ```
-[tags.js lines 8-12 (reformatted)](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/f3cb520c05a9a038914bb9fb59f7173bda7ece05/frontend/src/api/tags.js#L8-L12)
+[Tags.js lines 8-12 (reformatted)](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/f3cb520c05a9a038914bb9fb59f7173bda7ece05/frontend/src/api/tags.js#L8-L12)
 
 While the Tags list actually downloads every time the page is loaded, the Community Agreement decides whether to reload based on whether the version number has changed. The Community Agreement can then only be marked as stale and refetched on a server level update, such as the version changing (which triggers every user to review the Community Agreements on their next login). The below snippet shows the check made during the login sequence that decides whether to redownload the Community Agreement.
 

@@ -41,13 +41,13 @@ I did not use AI for my part of this phase.
 ## Discussion
 The primary questions my group had going into the prototyping phase were:
 
-1. Can users find what they're looking for with the search features and filters? Which search method/feature do they prefer?
-2. How do users prefer to identify and match with potential exchange partners? 
-3. What information are users most interested in seeing when looking at a post? What information is most imporant and what is irrelevant?
+1. Can users find what they're looking for with the Search features and Filters? Which search method/feature do they prefer?
+2. How do users prefer to identify and match with potential Exchange partners? 
+3. What information are users most interested in seeing when looking at a Post? What information is most imporant and what is irrelevant?
 
 For each of these, we designed a paper or digital prototype or set of paper prototypes to assess user preferences and comfort with our ideas.
 
-I was responsible for interviewing and answering question 3. To this end, I made a paper prototype of what is now our full-page post display. This version has a large title and username at the top, three small images below, then a description, category tags, location, and timeframe to the left, and in the right column, a rating out of five stars, then the 'looking for' box, AI use, the send offer button, then a compatibility notification indication 'you' have something this user is looking for. See this at /images/prototype-listing-display.jpg. 
+I was responsible for interviewing and answering question 3. To this end, I made a paper prototype of what is now our full-page Post display. This version has a large title and username at the top, three small images below, then a description, Category Tags, location, and timeframe to the left, and in the right column, a Rating out of five stars, then the 'looking for' box, AI use, the Send Offer button, then a compatibility notification indication 'you' have something this user is looking for. See this at /images/prototype-listing-display.jpg. 
 
-From this interview, I discovered that users generally found this page easy to read and understand at a glace. Titles for the different types of information were more helpful than potentially abstract icons. Users found the five-star rating to be the most important information when considering whether to send an offer. To that end, users wanted to see more information about the other person's experience/ability, number of past matches, and more identifying information. 
+From this interview, I discovered that users generally found this page easy to read and understand at a glace. Titles for the different types of information were more helpful than potentially abstract icons. Users found the five-star Rating to be the most important information when considering whether to send an Offer. To that end, users wanted to see more information about the other person's experience/ability, number of past matches, and more identifying information. 
 
