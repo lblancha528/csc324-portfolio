@@ -67,9 +67,13 @@ _Applies to every page: Engineering Process is about the right amount of prose. 
 
 ## Discussion
 
-bug filed/resolved: issue 71 to PR 126, can't delete accounts
-PR filed: PR 114, settling merge conflicts with report buttons, Cici and Danny approved it
-code review performed: PR 135, Cici's red dot feature
+A bug filed: Often to prepare for live demonstrations of GrinnSkill to the class, I wanted to delete my account to give the full perspective of a new user logging in for the first time. However, during an in person meeting in late October when I tried to do just that, I found the Delete Account button didn't react and simply gave an error and returned the User to the previous screen. I promptly filed [bug #71](https://github.com/grinnell-csc324-fall-2026/skill-trade/issues/71) on the issue. This led to [PR #126](https://github.com/grinnell-csc324-fall-2026/skill-trade/pull/126) where Cici resolved this issue.
+
+A PR filed: I filed many PRs throughout the semester as I completed featural work. One to look at in particular is [PR #114](https://github.com/grinnell-csc324-fall-2026/skill-trade/pull/114) which wrapped up the reporting feature. Not only is it a good example of a PR in response to group discussion and live issues, but it also received decent feedback from Cici and was approved by Danny,.
+
+A code review performed: Although unfortunately retroactive, I reviewed Cici's [PR #135](https://github.com/grinnell-csc324-fall-2026/skill-trade/pull/135) which added a small red dot to Exchanges that are waiting on User action. I examined each part of her modifications, opened the site, and left comments on possible fixes XXX
+
+PR 135, Cici's red dot feature
 bonus: process of reporting feature, 53-communicating-107-107-114
 
 XXX comments on 53 107 114 are ai
