@@ -6,7 +6,7 @@ draft: false
 ---
 
 {{< notes >}}
-**STATUS: ⏳ Waiting on Self-learning (Dec 15).** It overlaps with Self-learning; finish that first.
+**STATUS: ✅ Done (Dec 18).**
 
 **PM, Dec 4:** Not discussed directly. PM agreed Architecture and Self-learning overlap, and Self-learning is now the React-with-Claude learning you're doing.
 _Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._

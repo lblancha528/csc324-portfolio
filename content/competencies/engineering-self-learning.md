@@ -6,7 +6,7 @@ draft: false
 ---
 
 {{< notes >}}
-**STATUS: ⏳ Waiting on your React learning (Dec 15).** Check with PM that it fits the prompt, which asks for "a portion of your tech tutorial" plus the tool's strengths and weaknesses and one sticking point.
+**STATUS: ✅ Done (Dec 18).**
 
 **PM, Dec 4:** **Topic: learning React with Claude, which you're doing now.** Keep a record of the sessions (questions asked, what clicked, quiz results) as you go.
 _Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
@@ -31,10 +31,19 @@ _Applies to every page: Engineering Process is about the right amount of prose. 
 {{< /notes >}}
 
 ## Location in the project
+NA
 
 ## My contributions
+I used Claude to retroactively understand React and the frontend of GrinnSkill.
 
 ## Use of generative AI
+Claude was used to explain the existing codebase.
 
 ## Discussion
-XXX learning react from Claude through completed project, process of figuring stuff out
+Since I used Claude to write a lot of code very fast, I wasn't able to take the time to understand the components of my primary tools and the structures they uphold within the project. Thus, towards the end of the semester, I took time to examine the existing codebase and have Claude explain how each part connects to the whole.
+
+This process felt a lot more like studying than coding, especially in comparison to writing and learning the code together from the start. It often felt overwhelming to pick a place to jump in, and the project felt too big to wrap my head around. To help, I instructed Claude to present a high-level description of the frontend, then picked a section that didn't make sense yet and requested to zoom in on that aspect in more detail. This process was helpful to get the broad picture, then the finer details, without getting lost in the literal code and syntax.
+
+The technology I learned about was the React library and how it goes about composing a UI. React uses components that can be reused in many places across a site, making it easy to keep the look cohesive and consistent between pages. This is also one reason we chose an existing library over plain HTML. We use React as the foundation of our frontend and to create our UI.
+
+One sticking point I encountered was in the Post ID type. While exploring, I noticed that IDs are output from the server as numbers, since the database stores IDs as numbers, but as strings from the page address, which is how React knows what page to display. I was confused why we had different instances of Post IDs to begin with and how they are used. Digging deeper, I learned the two instances come from the backend and frontend, respectively. This is relevant when we need to use the ID, since the [`Map` that handles caching](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/c9a51bd406d6b2d057e1e0d234ae97d7b39df1a1/frontend/src/posts/postStore.js#L28-L35) uses string keys, but the Post ID source may or may not give a string. Thus, we convert all IDs to strings before keying into the `Map`.
