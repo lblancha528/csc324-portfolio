@@ -9,7 +9,7 @@ draft: false
 **PM, Dec 4:** **Only list YOUR tools. Claude Code as the main tool is fine.** The login bug story can be used here and on Testing Strategies.
 _Applies to every page: Engineering Process is about the right amount of prose. The other pages need more **code snippets and specific citations**. Cite AI at the page level (the Use of generative AI section). You can email PM before Dec 14 to check factual or process pages; design pages need an in-person check._
 
-**STATUS: 🟡 Outline only (Dec 15).** Two XXX bullets: the tools list and the login-bug story (short version; the full story is on Testing Strategies). Location and My contributions are empty. Typo on line 80: "CLaude".
+**STATUS: ✅ Done (Dec 18).**
 
 **Plan (PM meeting, Nov 13)**
 - Reflect on the **post-MVP user testing** you did.
@@ -73,14 +73,19 @@ _Applies to every page: Engineering Process is about the right amount of prose. 
 {{< /notes >}}
 
 ## Location in the project
+- [PR #136](https://github.com/grinnell-csc324-fall-2026/skill-trade/pull/136): coverage tools, Coverage Gutters, and the GitHub Actions test workflow
+- [Commit d3032f3](https://github.com/grinnell-csc324-fall-2026/skill-trade/commit/d3032f3): installing Playwright and keeping its tests apart from Vitest
+- [docs/Playwright Notes.md, Hiccup 1](https://github.com/grinnell-csc324-fall-2026/skill-trade/blob/c9a51bd406d6b2d057e1e0d234ae97d7b39df1a1/docs/Playwright%20Notes.md#L164): the Vitest/Playwright conflict
 
 ## My contributions
+NA
 
 ## Use of generative AI
 All of my coding and development work was done using Claude.
 
 ## Discussion
-XXX tools: claude, vscode, github, vitest, playwright 
+The primary development tool I used this semester was Claude Code. I was able to implement features and fix bugs very quickly, and get a quick eagle-eye view of the project or step-by-step explanations for problems. Claude also wrote unit tests and pushed code as we worked. However, the AI is not infallible and we often had to backtrack and rework first attempts. In future, I would try to lay out plans in more detail before beginning, and create project-specific skills and tools for working with agentic models.
 
-XXX Story: caching regimen introduced a bug that prevented users from logging in. Wasn't caught until playwright tests couldn't login. This was because the unit tests for caching written by claude only assessed static data, not moments of change, which is where this big occured.
+We wrote code in VS Code, which is a great all-in-one IDE, and late in the project we used the [Coverage Gutters](https://github.com/grinnell-csc324-fall-2026/skill-trade/pull/136) to assess our test suites. The only major downside here was running servers often killed my laptop. My group used Git and GitHub to manage our shared files and tasks, Vitest for unit tests that run on each PR, and Playwright for end-to-end testing.
 
+These last two actually caused some trouble at first. When I first installed Playwright, Vitest tried to run Playwright's filler test since each library uses the same file naming conventions. To [fix this](https://github.com/grinnell-csc324-fall-2026/skill-trade/commit/d3032f3), I needed to move Playwright's tests into a new folder [`e2e`](https://github.com/grinnell-csc324-fall-2026/skill-trade/tree/c9a51bd406d6b2d057e1e0d234ae97d7b39df1a1/frontend/e2e) and have Vitest ignore the folder.

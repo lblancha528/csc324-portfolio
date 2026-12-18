@@ -2,6 +2,9 @@
 {{- with .Site.Params.subtitle }}
 <div class="site-description"><p>{{ . | $.Page.RenderString }}</p></div>
 {{- end }}
+{{- with .Site.Params.siteNote }}
+<p class="site-note">{{ . }}</p>
+{{- end }}
 {{- $pages := where (where .Site.RegularPages "Section" "in" .Site.Params.mainSections) "Params.hidden" "ne" true }}
 <ul class="posts">
 	{{- range $pages.ByWeight }}

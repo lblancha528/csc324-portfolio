@@ -14,3 +14,4 @@ params:
   subtitle: "Where I describe how the work I've done on GrinnSkill demonstrates my competency in major design areas"          # one-line description shown on the home page
   mainSections: [competencies]
   customcss: [css/custom.css]
+  siteNote: "This site was generated using Claude. The prose for each competency is written by Oskar Blanchard."   # shown on the home page under the subtitle

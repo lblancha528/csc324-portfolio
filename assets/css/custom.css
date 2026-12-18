@@ -39,3 +39,6 @@ h1::before, h2::before, h3::before, h4::before, h5::before, h6::before { content
 .post-content .body h2 { font-size: 1.4rem; margin-top: 2rem; }
 .post-content .body h3 { font-size: 1.15rem; margin-top: 1.5rem; }
 .post-content .body h4 { font-size: 1rem; }
+
+/* Authorship note on the home page */
+.site-note { font-size: 0.9rem; font-style: italic; opacity: 0.8; margin-top: -0.5rem; }
